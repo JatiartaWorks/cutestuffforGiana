@@ -1,5 +1,5 @@
 const title = document.querySelector('.title')
-const text = `buat kamu gianaa!!`.split('')
+const text = `buat kamu giana`.split('')
 
 // Create container for better responsive layout
 title.style.display = 'flex'
